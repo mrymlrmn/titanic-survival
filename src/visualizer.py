@@ -33,3 +33,4 @@ class Visualizer:
 
         plt.tight_layout()
         plt.show()
+        fig.savefig('charts/eda_report.png')

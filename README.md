@@ -14,6 +14,9 @@ Ticket class mattered more than I expected. First class passengers had dramatica
 
 Family size had an interesting pattern. Passengers traveling completely alone didn't actually do as well as those with one or two family members. But large families struggled too — probably harder to move quickly together.
 
+## Charts
+![EDA Report](charts/eda_report.png)
+
 ## How it went
 
 I built a Random Forest classifier — essentially a collection of decision trees that vote on the outcome. The model ended up at **83% accuracy**, which I'm happy with for a first pass.
