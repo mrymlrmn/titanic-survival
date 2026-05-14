@@ -39,7 +39,7 @@ titanic-survival/
 │   ├── visualizer.py        # EDA charts
 │   └── model_trainer.py     # Trains and evaluates the model
 ├── models/
-│   └── titanic_model.pkl
+│   └── .gitkeep
 ├── main.py
 └── requirements.txt
 ```
