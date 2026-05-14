@@ -1,0 +1,58 @@
+# Titanic Survival Prediction
+
+I picked this project because the question felt personal — if you were on the Titanic, would you have made it?
+
+Turns out, a lot depended on things you had no control over: whether you were a woman, how much your ticket cost, whether your family was with you. I wanted to see how well a machine learning model could pick up on those patterns.
+
+## What the data showed
+
+Before training anything, I spent time just looking at the data. A few things stood out:
+
+Gender was by far the strongest signal. The gap between male and female survival rates is striking — the "women and children first" rule wasn't just a saying, it shows up clearly in the numbers.
+
+Ticket class mattered more than I expected. First class passengers had dramatically better survival rates than third class. Money, even in a disaster, made a difference.
+
+Family size had an interesting pattern. Passengers traveling completely alone didn't actually do as well as those with one or two family members. But large families struggled too — probably harder to move quickly together.
+
+## How it went
+
+I built a Random Forest classifier — essentially a collection of decision trees that vote on the outcome. The model ended up at **83% accuracy**, which I'm happy with for a first pass.
+
+| | Precision | Recall | F1-Score |
+|---|---|---|---|
+| Did not survive | 0.84 | 0.88 | 0.86 |
+| Survived | 0.81 | 0.76 | 0.78 |
+
+## Project structure
+
+```
+titanic-survival/
+│
+├── data/
+│   └── train.csv
+├── src/
+│   ├── data_loader.py       # Loads the CSV file
+│   ├── preprocessing.py     # Cleans and encodes the data
+│   ├── visualizer.py        # EDA charts
+│   └── model_trainer.py     # Trains and evaluates the model
+├── models/
+│   └── titanic_model.pkl
+├── main.py
+└── requirements.txt
+```
+
+## How to run
+
+```bash
+pip install -r requirements.txt
+python main.py
+```
+
+## What I'd try next
+
+Extracting titles from passenger names — Mr, Mrs, Master — might add useful signal the model is currently missing. I'd also like to try XGBoost and see if it pushes accuracy past 85%.
+
+---
+
+*Dataset: Titanic — Machine Learning from Disaster (Kaggle)*  
+*Developed by Maryam Larimian — Germany*
