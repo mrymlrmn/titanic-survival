@@ -26,6 +26,8 @@ class Titanic_preprocessor:
         })
         # Convert port of embarkation to separate binary columns
         self.df = pd.get_dummies(self.df, columns=['Embarked'])
+        # Create family size column
+        self.df['Family'] = self.df['SibSp'] + self.df['Parch']
         return self.df
 
     def process(self):
