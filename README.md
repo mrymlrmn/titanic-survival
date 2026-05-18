@@ -4,6 +4,8 @@ I picked this project because the question felt personal — if you were on the 
 
 Turns out, a lot depended on things you had no control over: whether you were a woman, how much your ticket cost, whether your family was with you. I wanted to see how well a machine learning model could pick up on those patterns.
 
+**[Try the live app here](https://titanic-survival-prediction-yourlink.streamlit.app/)**
+
 ## What the data showed
 
 Before training anything, I spent time just looking at the data. A few things stood out:
@@ -31,7 +33,6 @@ I submitted the predictions to the Kaggle Titanic competition and scored **0.756
 
 ## Project structure
 
-```
 titanic-survival/
 │
 ├── data/
@@ -46,14 +47,15 @@ titanic-survival/
 ├── models/
 ├── main.py
 └── requirements.txt
-```
+
 
 ## How to run
 
-```bash
+## How to run
+
 pip install -r requirements.txt
 python main.py
-```
+streamlit run app.py
 
 ## What I'd try next
 
@@ -61,5 +63,7 @@ Extracting titles from passenger names — Mr, Mrs, Master — might add useful 
 
 ---
 
-*Dataset: Titanic — Machine Learning from Disaster (Kaggle)*  
-*Developed by Maryam Larimian — Germany*
+*Dataset from Kaggle — Titanic: Machine Learning from Disaster*
+
+---
+**Developed by:** Maryam Larimian — Germany
