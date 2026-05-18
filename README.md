@@ -4,7 +4,7 @@ I picked this project because the question felt personal — if you were on the 
 
 Turns out, a lot depended on things you had no control over: whether you were a woman, how much your ticket cost, whether your family was with you. I wanted to see how well a machine learning model could pick up on those patterns.
 
-**[Try the live app here](https://titanic-survival-prediction-yourlink.streamlit.app/)**
+**[Try the live app here](https://titanic-survival-refveorjzsjd25tggrgbvj.streamlit.app/)**
 
 ## What the data showed
 
